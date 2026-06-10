@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/AgriSmart/static/css/main.e6c13ad2.css",
+    "main.js": "/AgriSmart/static/js/main.a632eb5c.js",
+    "static/js/453.03346f77.chunk.js": "/AgriSmart/static/js/453.03346f77.chunk.js",
+    "static/media/tractor.jpg": "/AgriSmart/static/media/tractor.d32260333a1cdbdb9e33.jpg",
+    "static/media/harvester.jpg": "/AgriSmart/static/media/harvester.19011e7815438a9cffe7.jpg",
+    "static/media/solarpump.jpg": "/AgriSmart/static/media/solarpump.762ac86d63f7b5d044c2.jpg",
+    "static/media/seeddrill.jpg": "/AgriSmart/static/media/seeddrill.3464a439e96d4d760635.jpg",
+    "static/media/powertiller.jpg": "/AgriSmart/static/media/powertiller.027b79f00f43744a6ffd.jpg",
+    "static/media/drone.jpg": "/AgriSmart/static/media/drone.be12c91700ce72f6ac24.jpg",
+    "static/media/brushcutter.jpg": "/AgriSmart/static/media/brushcutter.a9fca96b208d11b68126.jpg",
+    "index.html": "/AgriSmart/index.html",
+    "main.e6c13ad2.css.map": "/AgriSmart/static/css/main.e6c13ad2.css.map",
+    "main.a632eb5c.js.map": "/AgriSmart/static/js/main.a632eb5c.js.map",
+    "453.03346f77.chunk.js.map": "/AgriSmart/static/js/453.03346f77.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a632eb5c.js"
+  ]
+}
