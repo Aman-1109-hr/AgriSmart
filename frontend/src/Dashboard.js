@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Predictor from './Predictor';
+import Mills from './Mills'; // 1. Add this import
 
 const Dashboard = ({ user, onLogout }) => {
   const [activeTab, setActiveTab] = useState('home');
@@ -90,6 +91,7 @@ const Dashboard = ({ user, onLogout }) => {
         <div onClick={() => setActiveTab('ledger')} style={activeTab === 'ledger' ? styles.activeNav : styles.navItem}>📊 Ledger (Exp/Sales)</div>
         <div onClick={() => setActiveTab('predict')} style={activeTab === 'predict' ? styles.activeNav : styles.navItem}>🌱 AI Predictor</div>
         <div onClick={() => setActiveTab('community')} style={activeTab === 'community' ? styles.activeNav : styles.navItem}>💬 Community Chat</div>
+         <div onClick={() => setActiveTab('mills')} style={activeTab === 'mills' ? styles.activeNav : styles.navItem}>🏭 Nearby Mills</div>
         <div onClick={() => setActiveTab('profile')} style={activeTab === 'profile' ? styles.activeNav : styles.navItem}>👤 Profile</div>
         <button onClick={onLogout} style={styles.exitBtn}>Exit to Home</button>
       </aside>
@@ -260,7 +262,7 @@ const Dashboard = ({ user, onLogout }) => {
               </form>
             </div>
           )}
-
+             {activeTab === 'mills' && <Mills profileLocation={profileData.area || 'Rewari'} />}
           {/* 5. PROFILE TAB */}
           {activeTab === 'profile' && (
             <div style={{ ...styles.card, maxWidth: '600px' }}>
