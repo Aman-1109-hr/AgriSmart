@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/AgriSmart/static/css/main.e6c13ad2.css",
-    "main.js": "/AgriSmart/static/js/main.a632eb5c.js",
+    "main.js": "/AgriSmart/static/js/main.47a80b15.js",
     "static/js/453.03346f77.chunk.js": "/AgriSmart/static/js/453.03346f77.chunk.js",
     "static/media/tractor.jpg": "/AgriSmart/static/media/tractor.d32260333a1cdbdb9e33.jpg",
     "static/media/harvester.jpg": "/AgriSmart/static/media/harvester.19011e7815438a9cffe7.jpg",
@@ -12,11 +12,11 @@
     "static/media/brushcutter.jpg": "/AgriSmart/static/media/brushcutter.a9fca96b208d11b68126.jpg",
     "index.html": "/AgriSmart/index.html",
     "main.e6c13ad2.css.map": "/AgriSmart/static/css/main.e6c13ad2.css.map",
-    "main.a632eb5c.js.map": "/AgriSmart/static/js/main.a632eb5c.js.map",
+    "main.47a80b15.js.map": "/AgriSmart/static/js/main.47a80b15.js.map",
     "453.03346f77.chunk.js.map": "/AgriSmart/static/js/453.03346f77.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.a632eb5c.js"
+    "static/js/main.47a80b15.js"
   ]
 }
